@@ -1,14 +1,12 @@
 import React from "react";
 import "./Footer.css";
-import logo from "../../assets/logo.jpg";
 import user_icon from "../../assets/user_icon.jpg";
 const footer = () => {
   return (
     <div className="footer">
       <div className="footer_top">
         <div className="footer_top_left">
-          <img src={logo} alt="Logo" />
-          <p>I am full stack developer from,Addis Abebe, Ethiopia</p>
+          <img src="/portfolio-react//logo.jpg" alt="Logo" />          <p>I am full stack developer from,Addis Abebe, Ethiopia</p>
         </div>
         <div className="footer_top_right">
           <div className="footer_email_input">

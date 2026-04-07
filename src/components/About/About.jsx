@@ -1,6 +1,5 @@
 import React, { useState } from "react";
 import "./About.css";
-import profile_img from "../../assets/profile_img.jpg";
 
 const skillsData = [
   { name: "HTML", level: "85%" },
@@ -39,8 +38,8 @@ const About = () => {
       {/* CONTENT */}
       <div className="about_sectins">
         <div className="about_left">
-          <img src={profile_img} alt="Profile" />
-        </div>
+          <img className="about-profile-img" src="/portfolio-react/profile_img.jpg" alt="Profile Image" />       
+           </div>
 
         <div className="about_right">
           <div className="para">

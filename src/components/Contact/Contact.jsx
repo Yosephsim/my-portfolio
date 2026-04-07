@@ -1,6 +1,5 @@
 import React from 'react'
 import './Contact.css'
-import logo from '../../assets/logo.jpg'
 import mail_icon from '../../assets/mail_icon.jpg'
 import location_icon from '../../assets/location_icon.jpg'
 import call_icon from '../../assets/call_icon.jpg'
@@ -21,7 +20,6 @@ const Contact = () => {
       },
       body: JSON.stringify(Object.fromEntries(formData)),
     }).then(res => res.json())
-
     if (res.success) {
       alert("Message sent successfully ✅")
       event.target.reset()
@@ -35,7 +33,6 @@ const Contact = () => {
       <div className="contact_title">
         <h1>Get in Touch</h1>
       </div>
-
       <div className="contact_section">
 
         {/* LEFT */}

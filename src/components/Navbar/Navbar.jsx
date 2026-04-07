@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import "./Navbar.css";
-import logo from "../../assets/logo.jpg";
+import logo from "/public/logo.jpg";
 import AnchorLink from "react-anchor-link-smooth-scroll";
 
 const Navbar = () => {

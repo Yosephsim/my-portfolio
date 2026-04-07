@@ -47,11 +47,11 @@
 
 /* Left (Image Section) */
 .about_left img {
-    width: 300px;
-    height: 300px;
+    width: 245px;
+    height: 250px;
     border-radius: 50%;
     object-fit: cover;
-    border: 5px solid white;
+    border: 5px solid rgb(119, 118, 120);
     transition: transform 0.3s ease-in-out;
 }
 

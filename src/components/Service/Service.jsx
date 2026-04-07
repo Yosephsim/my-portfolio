@@ -1,6 +1,5 @@
 import React, { useState } from 'react';
 import './Service.css';
-import logo from '../../assets/logo.jpg';
 import Services_Data from '../../assets/Service_data';
 import arrow_icon from '../../assets/arrow_icon.jpg';
 
@@ -16,8 +15,7 @@ const Service = () => {
     <div id="service" className="service">
       <div className="service_title">
         <h1>My Services</h1>
-        <img src={logo} alt="Theme Pattern" />
-      </div>
+        <img src="/logo.jpg" alt="Logo" />      </div>
 
       <div className="service_container">
         {visibleServices.map((service, index) => (

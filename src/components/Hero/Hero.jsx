@@ -1,17 +1,13 @@
 import React from "react";
 import "./Hero.css";
-import profile_img from "../../assets/profile_img.jpg";
 import AnchorLink from "react-anchor-link-smooth-scroll";
 
 const Hero = () => {
   return (
     <div id="home" className="hero">
       <div className="hero-container">
-        <img
-          src={profile_img}
-          alt="Yoseph Simeneh"
-          className="hero-profile-img"
-        />
+        <img className="hero-profile-img" src="/portfolio-react/profile_img.jpg" alt="Logo" />       
+
         <h1>
           <span>I'm Yoseph Simeneh,</span> Full Stack Developer based in
           Ethiopia.

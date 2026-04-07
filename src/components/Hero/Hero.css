@@ -9,12 +9,12 @@
 }
 
 .hero-profile-img {
-  width: 200px;
-  height: 200px;
+  width: 250px;
+  height: 245px;
   border-radius: 50%;
   object-fit: cover;
   margin-bottom: 30px;
-  border: 4px solid #1e293b;
+  border: 4px solid #706e70;
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
 }
 
