@@ -1,0 +1,194 @@
+/* src/About.css */
+.about {
+    width: 100vw;
+    /* Ensures full width */
+    max-width: 100%;
+    /* Prevents overflow */
+    padding: 80px 5%;
+    /* Adds some space on the sides */
+    box-sizing: border-box;
+    /* Ensures padding doesn't increase size */
+    text-align: center;
+    color: white;
+    background: linear-gradient(264deg, #22285a 0%, #1e0a2e 100%);
+}
+
+/* Title Section */
+.about_title {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 40px;
+}
+
+.about_title h1 {
+    font-size: 2.8rem;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.about_title img {
+    width: 100px;
+    height: 100px;
+    position: absolute;
+    right: 0;
+    opacity: 0.3;
+}
+
+/* About Sections */
+.about_sectins {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+
+/* Left (Image Section) */
+.about_left img {
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid white;
+    transition: transform 0.3s ease-in-out;
+}
+
+.about_left img:hover {
+    transform: scale(1.05);
+}
+
+/* Right (Text Section) */
+.about_right {
+    flex: 1;
+    text-align: left;
+}
+
+.para p {
+    font-size: 1.2rem;
+    line-height: 1.6;
+    margin-bottom: 15px;
+    opacity: 0.8;
+}
+
+/* Skills */
+.about_skills {
+    margin-top: 20px;
+}
+
+.about_skill {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 1rem;
+    font-weight: bold;
+    margin-bottom: 10px;
+    transition: 0.3s;
+}
+
+.about_skill p {
+    margin: 0;
+    text-transform: uppercase;
+}
+
+.about_skill hr {
+    height: 8px;
+    border: none;
+    background: linear-gradient(264deg, #0596c2 0%, #ff14e0 100%);
+    border-radius: 5px;
+    transition: width 0.4s ease-in-out;
+}
+
+
+
+/* Achievements */
+.about_achievements 
+{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 50px;
+    padding-top: 20px;
+    border-top: 2px solid rgba(255, 255, 255, 0.2);
+}
+
+.about_achievement {
+    text-align: center;
+}
+
+.about_achievement h1 {
+    background: linear-gradient(90deg, #B415FF 0%, #FF1493 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        font-size: 3rem;
+        font-weight: bold;
+        text-align: center;
+}
+
+.about_achievement p {
+    font-size: 1.2rem;
+   
+    font-weight: 500;
+}
+
+.about_skill:hover {
+    transform: scale(1.05);
+    transition: 0.5s;
+}
+
+.about_achievement:hover {
+    transform: scale(1.15);
+    transition: 0.5s;
+}
+
+/* Show More Button */
+.about_showmore {
+  margin-top: 20px;
+  display: inline-block;
+  padding: 12px 28px;
+  border-radius: 30px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  background: linear-gradient(90deg, #B415FF, #FF1493);
+  color: white;
+  transition: all 0.3s ease;
+}
+
+.about_showmore:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.4);
+}
+
+/* Responsive Design */
+@media screen and (max-width: 900px) {
+    .about_sectins {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .about_left img {
+        width: 250px;
+        height: 250px;
+    }
+
+    .about_right {
+        text-align: center;
+    }
+
+    .about_skill {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .about_skill hr {
+        width: 100%;
+    }
+
+    .about_achievements {
+        flex-direction: column;
+        gap: 20px;
+    }
+}

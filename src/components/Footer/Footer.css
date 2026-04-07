@@ -1,0 +1,162 @@
+/* ================= FOOTER BASE ================= */
+.footer {
+  font-family: Arial, sans-serif;
+  background-color: #25224a;
+  color: #f5f5f5;
+  padding: 40px 20px;
+}
+
+/* Center content for large screens */
+.footer>* {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* ================= TOP SECTION ================= */
+.footer_top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 30px;
+  margin-bottom: 40px;
+}
+
+.footer_top_left {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex: 1;
+}
+
+.footer_top_left img {
+  border-radius: 50%;
+  width: 60px;
+}
+
+.footer_top_left p {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #ccc;
+  max-width: 420px;
+}
+
+/* ================= EMAIL SECTION ================= */
+.footer_top_right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.footer_email_input {
+  display: flex;
+  align-items: center;
+  background-color: #333;
+  padding: 10px 14px;
+  border-radius: 6px;
+}
+
+.footer_email_input img {
+  width: 22px;
+  margin-right: 10px;
+}
+
+.footer_email_input input {
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #fff;
+  font-size: 0.95rem;
+  width: 240px;
+}
+
+.footer_email_input input::placeholder {
+  color: #aaa;
+}
+
+/* Subscribe Button */
+.footer_subscribe {
+  background: linear-gradient(264deg, #df8908, #b415ff);
+  color: #fff;
+  padding: 12px 22px;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: transform 0.3s ease, opacity 0.3s ease;
+  border: none;
+}
+
+.footer_subscribe:hover {
+  transform: translateY(-2px);
+  opacity: 0.9;
+}
+
+/* ================= DIVIDER ================= */
+.footer hr {
+  border: none;
+  border-top: 1px solid #444;
+  margin: 40px 0;
+}
+
+/* ================= BOTTOM SECTION ================= */
+.footer_bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.footer_bottom-left {
+  font-size: 0.95rem;
+  color: #aaa;
+}
+
+.footer_bottom-right {
+  text-align: center;
+  display: flex;
+  gap: 25px;
+}
+
+.footer_bottom-right p {
+  font-size: 0.95rem;
+  cursor: pointer;
+  color: #ccc;
+  transition: color 0.3s ease;
+}
+
+.footer_bottom-right p:hover {
+  color: #4f46e5;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 1024px) {
+  .footer_top {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .footer_top_left {
+    justify-content: center;
+  }
+
+  .footer_top_right {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 768px) {
+  .footer_email_input input {
+    width: 180px;
+  }
+
+  .footer_bottom {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .footer_bottom-right {
+    flex-direction: column;
+    gap: 12px;
+  }
+}

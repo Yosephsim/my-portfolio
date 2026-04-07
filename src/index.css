@@ -1,0 +1,22 @@
+/* Global reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #020617;
+  overflow-x: hidden;
+}
+
+#home,
+#about,
+#service,
+#work,
+#contact {
+  scroll-margin-top: 80px;
+  /* navbar height */
+}

@@ -1,0 +1,90 @@
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 100px 20px;
+  background: radial-gradient(circle at center, #1e293b 0%, #0f172a 100%);
+  text-align: center;
+}
+
+.hero-profile-img {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 30px;
+  border: 4px solid #1e293b;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.hero h1 {
+  font-size: 3.5rem;
+  font-weight: 700;
+  max-width: 900px;
+  line-height: 1.2;
+  margin-bottom: 20px;
+  color: #f8fafc;
+}
+
+.hero h1 span {
+  background: linear-gradient(264deg, #df8908 -5.09%, #b415ff 106.26%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  color: #94a3b8;
+  max-width: 600px;
+  margin: 0 auto 40px;
+  line-height: 1.6;
+}
+
+.hero-btns {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-connect-btn {
+  text-decoration: none;
+  padding: 18px 40px;
+  background: linear-gradient(264deg, #df8908 -5.09%, #b415ff 106.26%);
+  border-radius: 50px;
+  color: white;
+  font-weight: 600;
+  transition: transform 0.3s;
+}
+
+.hero-resume-btn {
+  padding: 18px 40px;
+  border: 2px solid #f8fafc;
+  border-radius: 50px;
+  color: #f8fafc;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.hero-connect-btn:hover, .hero-resume-btn:hover {
+  transform: translateY(-5px);
+  border-color: #6366f1;
+}
+
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 2.2rem;
+  }
+
+  .hero-btns {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .hero-profile-img {
+    width: 150px;
+    height: 150px;
+  }
+}

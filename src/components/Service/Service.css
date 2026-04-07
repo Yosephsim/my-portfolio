@@ -1,0 +1,144 @@
+/* Service Section */
+.service {
+  padding: 60px 20px;
+  background-color: hwb(200 4% 95% / 0.8);
+}
+
+/* Title */
+.service_title {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.service_title h1 {
+  font-size: 36px;
+  color: #a79d9d;
+  margin-bottom: 20px;
+}
+
+.service_title img {
+  width: 80px;
+  border-radius: 50%;
+}
+
+/* Grid Layout */
+.service_container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+  margin-bottom: 30px;
+}
+
+/* Card */
+.service_card {
+  background: #110202;
+  padding: 50px;
+  border-radius: 15px;
+  border: 2px solid wheat;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  transition: all 0.3s ease;
+  animation: fadeUp 0.5s ease forwards;
+}
+
+.service_card h3 {
+  font-size: 28px;
+  color: #1d72b8;
+  font-weight: 800;
+}
+
+.service_card h2 {
+  font-size: 1.8rem;
+  font-weight: bold;
+  text-align: center;
+  background: linear-gradient(90deg, #b415ff, #ff1493);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.service_card p {
+  font-size: 18px;
+  color: #999;
+}
+
+/* Hover */
+.service_card:hover {
+  transform: translateY(-10px);
+  background: white;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* Read More */
+.services_readmore {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  color: #1d72b8;
+}
+
+.services_readmore img {
+  width: 18px;
+  transition: transform 0.3s ease;
+}
+
+.services_readmore:hover img {
+  transform: translateX(6px);
+}
+
+/* Show More Button */
+.show_more_wrapper {
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+.show_more_btn {
+  background: linear-gradient(135deg, #4f46e5, #9333ea);
+  color: white;
+  padding: 14px 36px;
+  border-radius: 999px;
+  border: none;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 10px 25px rgba(79, 70, 229, 0.35);
+}
+
+.show_more_btn:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 15px 35px rgba(79, 70, 229, 0.5);
+}
+
+.show_more_btn:active {
+  transform: scale(0.95);
+}
+
+/* Animation */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .service_container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .service_container {
+    grid-template-columns: 1fr;
+  }
+}
